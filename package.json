@@ -14,7 +14,7 @@
   "description": "",
   "devDependencies": {
     "gulp": "^5.0.0",
-    "gulp-imagemin": "^7.1.0",
+    "gulp-imagemin": "^9.2.0",
     "gulp-images": "^0.0.3",
     "gulp-sass": "^5.1.0",
     "sass": "^1.79.5"
